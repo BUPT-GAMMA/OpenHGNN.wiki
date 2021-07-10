@@ -16,7 +16,9 @@ We want to release the OpenHGNN version0.1 in Sept.
   - User Guide: https://docs.dgl.ai/guide/index.html--The chapter 1,2,3,5 are you must finish watching
   - Docs: https://docs.dgl.ai/index.html for reference
 - OpenHGNN
-  - Docs:
+  - Docs:https://github.com/BUPT-GAMMA/OpenHGNN
+  - components: [TrainerFlow](./openhgnn/trainerflow/#Trainerflow), [Model](./openhgnn/models/#Model), [Task](./openhgnn/tasks/#Task).
+
 
 ## The Paper List
 
