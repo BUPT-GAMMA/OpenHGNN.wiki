@@ -1,5 +1,3 @@
-# A plan to release OpenHGNN version 0.1
-
 We want to release the OpenHGNN version0.1 in Sept.
 
 ## The basic to implement model
